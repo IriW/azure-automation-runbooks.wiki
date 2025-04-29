@@ -97,26 +97,34 @@ Styling is inline and simple, making it compatible with most email clients.
 ## Potential Improvements
 
 **Error Logging**
+
 Instead of printing errors, consider logging them to a file or monitoring system for better traceability.
 
 **Batch Size for VMs**
+
 If there are many VMs, fetching all of them using list_all() might lead to performance issues. Consider paginating the results or limiting the scope.
 
 **Retry Logic**
+
 Add retry logic for Azure SDK operations (e.g., starting/stopping VMs) and SendGrid API calls in case of transient errors.
 
 **Validation**
+
 Ensure the automationassets variables (subscription_id, sendgrid_key, etc.) are correctly configured before execution.
 
 **Unused Imports**
+
 Remove smtplib and ssl as they are not used in the script.
 
 **Concurrency**
+
 VM operations (start/stop) are performed sequentially. For a large number of VMs, consider using threading or asynchronous programming to speed up execution.
 
 **Security**
+
 The script prints sensitive error messages (e.g., from the SendGrid API response). Avoid exposing sensitive information in logs or output.
 
 **Conclusion**
+
 Correctness: The script is logically sound and should work as intended, provided the Azure environment and automationassets are correctly configured.
 Improvements: While the script is functional, applying the suggested improvements will enhance its performance, reliability, and security.
