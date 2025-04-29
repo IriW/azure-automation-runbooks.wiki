@@ -124,7 +124,7 @@ VM operations (start/stop) are performed sequentially. For a large number of VMs
 
 The script prints sensitive error messages (e.g., from the SendGrid API response). Avoid exposing sensitive information in logs or output.
 
-**Conclusion**
+## Conclusion
 
 Correctness: The script is logically sound and should work as intended, provided the Azure environment and automationassets are correctly configured.
 Improvements: While the script is functional, applying the suggested improvements will enhance its performance, reliability, and security.
